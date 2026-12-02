@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reumatología</title>
+    <style>
+        :root { --primary: #0f766e; --primary-dark: #115e59; --primary-light: #f0fdfa; --bg: #f1f5f9; --surface: #ffffff; --text: #1e293b; --border: #cbd5e1; --success: #10b981; --success-bg: #d1fae5; --danger: #ef4444; --danger-bg: #fee2e2; --warning: #f59e0b; --warning-bg: #fef3c7; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.7; }
+        .navbar { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); color: white; padding: 1.2rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .student-bar { display: flex; gap: 0.5rem; background: rgba(255,255,255,0.15); padding: 0.4rem 0.8rem; border-radius: 8px; }
+        .student-bar input { padding: 0.4rem 0.6rem; border: none; border-radius: 5px; font-size: 0.85rem; }
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 1.5rem; }
+        .topic-nav, .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+        .topic-btn, .tab-btn { padding: 0.65rem 1.2rem; border: 2px solid var(--border); background: white; border-radius: 8px; font-weight: 600; cursor: pointer; }
+        .topic-btn.active, .tab-btn.active { border-color: var(--primary); background: var(--primary); color: white; }
+        .card-panel { background: var(--surface); border-radius: 14px; padding: 2.2rem; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid var(--border); }
+        .hidden { display: none !important; }
+        h2 { color: var(--primary-dark); border-bottom: 3px solid #99f6e4; padding-bottom: 0.5rem; margin-bottom: 1.3rem; }
+        h3 { color: var(--primary); margin-top: 1.5rem; margin-bottom: 0.7rem; border-left: 4px solid var(--primary); padding-left: 0.75rem; background: var(--primary-light); padding: 0.35rem 0.75rem; }
+        ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+        table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; }
+        th, td { border: 1px solid var(--border); padding: 0.75rem; text-align: left; }
+        th { background: #ccfbf1; color: var(--primary-dark); }
+        .nursing-box { background: var(--warning-bg); border-left: 5px solid var(--warning); padding: 1.1rem; border-radius: 0 8px 8px 0; margin: 1.3rem 0; color: #78350f; }
+        .nanda-box { background: #eff6ff; border-left: 5px solid #0284c7; padding: 1.1rem; border-radius: 0 8px 8px 0; margin: 1.3rem 0; color: #1e3a8a; }
+        .material-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+        .material-item { border: 1px solid var(--border); border-radius: 10px; padding: 1.1rem; background: #f8fafc; text-align: center; }
+        .option-btn { display: block; width: 100%; text-align: left; padding: 0.95rem 1.1rem; margin-bottom: 0.65rem; border: 2px solid var(--border); border-radius: 10px; background: white; cursor: pointer; }
+        .option-btn.correct-ans { border-color: var(--success); background: var(--success-bg); font-weight: 600; }
+        .option-btn.wrong-ans { border-color: var(--danger); background: var(--danger-bg); }
+        .feedback-card { padding: 1.1rem; border-radius: 10px; margin-top: 1rem; }
+        .feedback-card.ok { background: var(--success-bg); border-left: 5px solid var(--success); }
+        .feedback-card.fail { background: var(--danger-bg); border-left: 5px solid var(--danger); }
+        .trap-pill { display: inline-block; background: #991b1b; color: white; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.4rem; }
+        .btn-action { background: var(--primary); color: white; border: none; padding: 0.75rem 1.4rem; border-radius: 8px; font-weight: 600; cursor: pointer; margin-top: 1rem; }
+        .report-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+        .stat-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 1rem; text-align: center; }
+        .stat-card .num { font-size: 1.8rem; font-weight: 800; color: var(--primary-dark); }
+        .review-row { border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin-bottom: 0.8rem; }
+        .review-row.ok { border-left: 5px solid var(--success); }
+        .review-row.fail { border-left: 5px solid var(--danger); }
+        @media print { .navbar, .topic-nav, .tabs, .no-print { display: none !important; } .card-panel { box-shadow: none; border: none; padding: 0; } }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    <script>window.ASIGNATURA = [];</script>
+    <script src="tema1.js"></script>
+<script src="tema1_amp1.js"></script>
+<script src="tema1_amp2.js"></script>
+<script src="tema1_amp3.js"></script>
+<script src="tema1_material_real.js"></script>
+<script src="tema1_amp4.js"></script>
+<script src="reto_avanzado.js"></script>
+
+<script src="preguntas_t1.js"></script>
+<script src="simulacion1.js"></script>
+<script src="simulacion2.js"></script>
+<script src="simulacion3.js"></script>
+<script src="simulacion4.js"></script>
+<script src="motor.js"></script>
+<script src="docente.js"></script>
+
+
+    <script src="motor.js"></script>
+</body>
+</html>
