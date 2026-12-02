@@ -2,7 +2,7 @@ function crearTarjetaFoto(titulo, nombreBase, descripcion) {
     return `
         <div class="material-item">
             <h4>${titulo}</h4>
-            <img src="imagenes/${nombreBase}.jpg"
+            <img src="${nombreBase}.jpg"
                  data-step="0"
                  onerror="
                     const exts = ['.png', '.jpeg', '.webp', '.JPG', '.PNG'];
